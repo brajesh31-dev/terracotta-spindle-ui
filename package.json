@@ -1,0 +1,24 @@
+{
+  "name": "@brajesh31-dev/terracotta-spindle-ui",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Original clay-and-fiber workshop controls for the browser.",
+  "exports": {
+    ".": "./terracotta-spindle-ui.js",
+    "./threads": "./thread-order/thread-order.js",
+    "./pitch": "./weave-pitch/weave-pitch.js",
+    "./repeat": "./repeat-stencil/repeat-stencil.js"
+  },
+  "files": [
+    "terracotta-spindle-ui.js",
+    "thread-order/thread-order.js",
+    "weave-pitch/weave-pitch.js",
+    "repeat-stencil/repeat-stencil.js"
+  ],
+  "scripts": {
+    "test": "node --test tests/package.test.mjs",
+    "test:browser": "node tests/chromium.mjs"
+  }
+}
