@@ -1,0 +1,3 @@
+# Terracotta Spindle
+
+See [llms.txt](llms.txt) for the integration index.
