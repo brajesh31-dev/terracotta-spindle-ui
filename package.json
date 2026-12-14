@@ -15,10 +15,26 @@
     "terracotta-spindle-ui.js",
     "thread-order/thread-order.js",
     "weave-pitch/weave-pitch.js",
-    "repeat-stencil/repeat-stencil.js"
+    "repeat-stencil/repeat-stencil.js",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
   ],
   "scripts": {
     "test": "node --test tests/package.test.mjs",
-    "test:browser": "node tests/chromium.mjs"
-  }
+    "test:browser": "node tests/chromium.mjs",
+    "build": "node tools/build.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/terracotta-spindle-ui.git"
+  },
+  "homepage": "https://brajesh31-dev.github.io/terracotta-spindle-ui/",
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0"
+  },
+  "sideEffects": true
 }
