@@ -54,7 +54,9 @@ try{
  assert.deepEqual((await values()).map(x=>x.id),originals);
  assert.equal(await loom.getByRole('status').textContent(),'Reorder cancelled.');
  assert.equal(await loom.locator('li[aria-current=true]').count(),0);
- await p.mouse.move(x,y);await p.mouse.down();await p.mouse.move(x,dy,{steps:10});await p.mouse.up();
+ const startAgain=await grips.first().boundingBox(),endAgain=await grips.last().boundingBox();
+ const gx=startAgain.x+startAgain.width/2,gy=startAgain.y+startAgain.height/2,gz=endAgain.y+endAgain.height/2;
+ await p.mouse.move(gx,gy);await p.mouse.down();await p.mouse.move(gx,gz,{steps:10});await p.mouse.up();
  assert.deepEqual((await values()).map(x=>x.id),[originals[1],originals[2],originals[0]]);
  assert.deepEqual(await p.evaluate(()=>changes.map(e=>e.operation)),['add','reorder','remove','reorder']);
  await p.waitForFunction(()=>document.querySelector('terracotta-threads').shadowRoot.querySelector('.shuttle').getAttribute('transform')==='translate(0 0)');
