@@ -88,7 +88,7 @@ class TerracottaThreads extends HTMLElement{
   const preview=[...this.#threads];const [moving]=preview.splice(preview.findIndex(t=>t.id===g.id),1);preview.splice(nearest,0,moving);
   this.#paint(preview);this.#shuttle.setAttribute("transform","translate("+((nearest-(preview.length-1)/2)*28)+" -10)")
  }
- #drop(e){const g=this.#drag;if(g?.pointer!==e.pointerId)return;this.#abort(false);this.#reorder(g.id,g.to,null);this.#motion()}
+ #drop(e){const g=this.#drag;if(g?.pointer!==e.pointerId)return;this.#abort(false);this.#reorder(g.id,g.to,null)}
  #abort(announce){
   const g=this.#drag;if(!g)return;this.#drag=null;
   if(g.grip.hasPointerCapture(g.pointer))g.grip.releasePointerCapture(g.pointer);
