@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/terracotta-spindle-ui-thread-order",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Thread order for browser pattern proofing.",
+  "exports": "./thread-order.js",
+  "files": [
+    "thread-order.js"
+  ]
+}
