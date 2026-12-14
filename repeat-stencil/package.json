@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/terracotta-spindle-ui-repeat-stencil",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Repeat stencil for browser pattern proofing.",
+  "exports": "./repeat-stencil.js",
+  "files": [
+    "repeat-stencil.js"
+  ]
+}
