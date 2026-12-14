@@ -1,0 +1,12 @@
+{
+  "name": "@brajesh31-dev/terracotta-spindle-ui-weave-pitch",
+  "version": "1.0.0",
+  "type": "module",
+  "author": "Brajesh Kumar",
+  "license": "MIT",
+  "description": "Weave pitch for browser pattern proofing.",
+  "exports": "./weave-pitch.js",
+  "files": [
+    "weave-pitch.js"
+  ]
+}
